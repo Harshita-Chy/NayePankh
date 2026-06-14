@@ -1,5 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 
+// updated name
+
 const NAV_LINKS = ["Home", "About", "Impact", "Join Us", "Donate"];
 
 const STATS = [
